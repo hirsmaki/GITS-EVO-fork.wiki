@@ -19,3 +19,54 @@ Welcome to the GITS-EVO-fork wiki!
 ## Removed features (for now)
 - Side missions
 - Revive system
+
+## Original feature list
+- most parameters working in server parameters - lots of customisable elements in mission
+- mission running really smooth! with loads of AI
+- player respawn
+- vehicle respawn (at airbase for helis, at destroy site for land vehicles)
+- vehicle repair, rearm and refuel in airbase, or at FARP's
+- Ammo crates featuring all weapons and items available in Alpha (bug free!) including full frogman eqpt crate
+- full loadout save (at ammo crates (thanks aeroson!) - marked on map) - including vest, backpack, uniform, ammo, weapons, weaponitems, equipped items, grenades etc
+- dynamic player markers on map
+- abandoned and damaged vehicle markers on map
+- MHQ (with heal action) - temporarily a pickup truck! - respawn to it using the flag action at base
+- ReconHQ - created by officer class - respawn to it using the flag action at base
+- Both MHQ and ReconHQ are destroyed in water
+- Teamkiller jail - strips kit after -5pts and leaves you to rot at -50 pts.
+- Engineer can make mobile FARP (repair, refuel and rearm) if he has a Toolkit and is near a repair truck (temp: Ifrit standing in for repair truck) which he can lock
+- Medic can make a MASH (forward heal point) if he has a Medikit (temp: toilet cubicle - bug: action not global at the moment so it only appears to him)
+- Intro music and load screen
+- globalised heal actions on MHQ and MASH's
+- Rank system implemented for ammo crates and vehicles (default parameter is 30 points per rank)
+- pilots can access choppers from the start unless parameter set to 150 points.
+- missile cameras for helis with missiles
+- Engineer can lock repair trucks (ifrit - temp)
+- Player squad join system - either use U/T menu Transfer option or use action on flag at base
+- base loadout tweaked (if playing unlocked it sets the weapons to high quality and full items, if playing locked it gives really basic stuff) - features standard kit for all players except pilots
+- custom support sounds and nuke sounds
+- BigPickle added an intro by [WD]Elvis
+- added save kit to ammo crates after ranking up (was deleted)
+- added save weapons to recon HQ
+- added flashlight to inventory (for night spawners)
+- better colour definition for custom actions (mando hitch, crew, eng lock, etc)
+- each class has different squad support functions (medic, engineer, officer, sniper, grenadier, pilot, AT, AA, MG, spy)
+- all players can build obstacles to block roads and make small protective defences (currently brick pallets!)
+- added mortar rounds (flares, smoke, laser etc) to camp mortars and spawned/support menu mortars
+- added working flares/smoke to support options
+- enemy reinforcements by truck
+- added POW camp (parameter) for more difficult capturing method - need to bring the POW/officer back to POW camp.
+- added hint to new players to remind them to save loadout (thanks w00der)
+- added spy class Alpha 4-3 lite rifleman - can go undercover etc (See guide for full details) - can toggle off in parameters for public servers. useful team member.
+- added killcam (parameter)
+- fixed vehicle marking system (integrated with Tophe's excellent vehicle respawn script)
+- fixed bug losing ammo with R3F and spy holstering weapon
+- support lumes definitely work at night (U menu)
+- added "officer killed by" message to shame idiots
+- added tankbusters chopper killer - one rocket will now kill a chopper and award you points for the kill
+- AI difficulty management script developed - testing in 2.0 to see if it is now too easy...
+- killcam and base raiders defaulted OFF
+- group will score points if non-officer POW's are transported back to POW camp
+- added parameter for reinforcement delay
+- added parameter for AI skill
+- added 3 parameters for vehicle respawn delay (air, land, abandoned)
